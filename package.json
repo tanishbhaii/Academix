@@ -1,0 +1,15 @@
+{
+  "name": "framion-academix",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Framion Academix website server (zero dependencies)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "check": "node tools/check-session.js"
+  },
+  "engines": {
+    "node": ">=18.17"
+  }
+}
